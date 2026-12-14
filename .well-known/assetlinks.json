@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.ufo1898.twa",
+    "sha256_cert_fingerprints": ["58:C2:26:10:36:D7:E1:90:6F:3B:5D:5F:BA:0D:98:58:91:86:27:B2:44:FF:5F:CB:D5:EF:B7:EB:23:16:E8:07"]
+  }
+}]
